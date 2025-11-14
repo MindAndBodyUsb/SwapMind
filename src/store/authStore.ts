@@ -13,7 +13,7 @@ type AuthState = {
 export const useAuthStore = create(
   persist<AuthState>(
     (set) => ({
-      login: { message: "", success: false },
+      login: { message: "", success: true },
       profile: { name: "Johan Garzon", email: "Johan@gmail.com", uid: "12345" },
       setLogin: (data) =>
         set(() => ({

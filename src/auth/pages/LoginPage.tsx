@@ -9,7 +9,6 @@ import Swal from 'sweetalert2'
 import placeholder from '../../assets/placeholder.png'
 import { useEffect } from 'react'
 
-
 type Inputs = {
   email: string;
   password: string;
@@ -19,6 +18,7 @@ export const LoginPage=() => {
 
   // Here I use Tanstack Query to handle the asynchronous requests and from there I save the status with zustand
   const { onLogin, isPending, isSuccess, isError, error } = useAuthLogin()
+
 
   const { register, handleSubmit, formState: { errors } } = useForm<Inputs>({
     // Here's how i handle the errors, here are the validations

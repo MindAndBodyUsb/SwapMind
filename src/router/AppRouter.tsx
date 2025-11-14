@@ -1,13 +1,13 @@
 import { BrowserRouter, Route, Routes } from 'react-router'
 
 import { lazy, Suspense } from 'react'
-import { MainPage } from '../nasa/pages/MainPage'
+import { MainPage } from '../swapmind/pages/MainPage'
 import { LoginPage } from '../auth/pages/LoginPage'
 import { RegisterPage } from '../auth/pages/RegisterPage'
-import { NasaLayout } from '../nasa/layout/NasaLayout'
-import { PrivateRoute } from '../nasa/components/PrivateRoute'
+import { NasaLayout } from '../swapmind/layout/NasaLayout'
+import { PrivateRoute } from '../swapmind/components/PrivateRoute'
 import { useAuthStore } from '../store/authStore'
-import { ProfilePage } from '../nasa/pages/ProfilePage'
+import { ProfilePage } from '../swapmind/pages/ProfilePage'
 
 const AuthLayout = lazy(() => {
   return import('../auth/layout/AuthLayout')

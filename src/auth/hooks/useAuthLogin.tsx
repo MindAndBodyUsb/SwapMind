@@ -19,6 +19,7 @@ export const useAuthLogin = () => {
     },
     onSuccess: ( data ) => {
       setLogin( data )
+      console.log(data)
       navigate('/')
     }
   })

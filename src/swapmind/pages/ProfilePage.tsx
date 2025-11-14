@@ -5,12 +5,13 @@ import { useProfile } from '../hooks/useProfile'
 
 
 export const ProfilePage = () => {
-  const { data, isLoading } = useProfile()
-    const onLogout = useAuthStore( state => state.setLogout )
-  
-    const onCloseSession = () => {
-      onLogout()
-    }
+  const { isLoading } = useProfile()
+  const data = useAuthStore( state => state.profile )
+  const onLogout = useAuthStore( state => state.setLogout )
+
+  const onCloseSession = () => {
+    onLogout()
+  }
 
   if ( isLoading ) {
     return (

@@ -1,5 +1,3 @@
-
-
 export interface Login {
   success: boolean;
   message: string;
@@ -13,9 +11,8 @@ export interface Register {
   statusCode?: number | null;
 }
 
-
 export interface ProfileInfo {
   name: string;
-  email: string,
-  uid: string
+  email: string;
+  uid: string;
 }
